@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Rishikesh Battarusetty</title>
+  <meta name="description" content="About Rishikesh Battarusetty: first-year Computer Science student at UIC, education, current focus, skills, and languages.">
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('rb-portfolio-theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-host"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">About</span>
+        <h1>Turning real problems into working software</h1>
+        <p class="lead">
+          First-year Computer Science student at the University of Illinois Chicago concentrating in Artificial Intelligence and Software Engineering.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-2" style="align-items:start;gap:32px;">
+          <div style="display:flex;flex-direction:column;gap:24px;">
+            <div class="reveal" style="display:flex;flex-direction:column;gap:16px;">
+              <h2>Background</h2>
+              <p style="font-size:1.02rem;line-height:1.75;">
+                I build full-stack web applications and work on AI/ML research, including a computer vision project that helps make live events more accessible for people who are Deaf or hard of hearing.
+              </p>
+              <p style="font-size:1.02rem;line-height:1.75;">
+                I enjoy turning a real problem into working software and learning from the people around me. I have also taught coding and robotics to K-14 students, which taught me to explain technical ideas clearly.
+              </p>
+              <div class="btn-group" style="margin-top:4px;">
+                <a class="btn btn-primary btn-sm" href="projects.html">See my flagship project</a>
+                <a class="btn btn-secondary btn-sm" href="experience.html">View experience</a>
+              </div>
+            </div>
+
+            <div class="card reveal">
+              <div class="snapshot-head">
+                <span class="snapshot-label">Current Focus</span>
+                <span class="tag tag-status">Active</span>
+              </div>
+              <ul class="feature-list" id="about-focus"></ul>
+            </div>
+          </div>
+
+          <figure class="card about-portrait-card reveal" style="margin:0;max-width:400px;width:100%;justify-self:end;">
+            <img
+              class="about-portrait-img"
+              src="assets/profile.jpg"
+              alt="Portrait of Rishikesh Battarusetty in a navy suit and glasses"
+              width="585"
+              height="806"
+              decoding="async"
+            >
+            <figcaption class="about-portrait-caption">
+              <strong>Rishikesh Battarusetty</strong>
+              <span>Chicago area, IL</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-border" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Education</span>
+          <h2 id="education-heading">Academic path</h2>
+        </div>
+        <div class="grid grid-2" id="about-education"></div>
+      </div>
+    </section>
+
+    <section class="section section-border" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Skills</span>
+          <h2 id="skills-heading">Tools &amp; technologies</h2>
+        </div>
+        <div class="grid grid-2" id="about-skills"></div>
+      </div>
+    </section>
+
+    <section class="section section-border" aria-labelledby="languages-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Languages</span>
+          <h2 id="languages-heading">Spoken languages</h2>
+        </div>
+        <div class="grid grid-3" id="about-languages"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="data/site-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

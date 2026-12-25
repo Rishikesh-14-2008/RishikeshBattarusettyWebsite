@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Rishikesh Battarusetty</title>
+  <meta name="description" content="SignBridge (flagship AI computer vision sign language translation project) and Money Mentor by Rishikesh Battarusetty.">
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('rb-portfolio-theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="projects">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-host"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Projects</span>
+        <h1>Built from real needs</h1>
+        <p class="lead">
+          Leading with SignBridge &mdash; an AI computer vision pipeline translating video into real-time American Sign Language gestures &mdash; alongside hackathon work and room for what&rsquo;s next.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="signbridge-section-heading">
+      <div class="container">
+        <h2 id="signbridge-section-heading" class="sr-only">Flagship project: SignBridge</h2>
+        <div id="projects-signbridge"></div>
+      </div>
+    </section>
+
+    <section class="section section-border" aria-labelledby="other-projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">More Work</span>
+          <h2 id="other-projects-heading">Other projects</h2>
+        </div>
+        <div class="grid grid-2" id="projects-other"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="data/site-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

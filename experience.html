@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience — Rishikesh Battarusetty</title>
+  <meta name="description" content="Engineering, AI/ML research, product development, and teaching experience of Rishikesh Battarusetty.">
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('rb-portfolio-theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="experience">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-host"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Experience</span>
+        <h1>Research, engineering &amp; teaching</h1>
+        <p class="lead">
+          Hands-on work across backend web development, AI/ML research, product development, cybersecurity research, and K-14 computer science instruction.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container container-narrow">
+        <div class="filter-bar" role="group" aria-label="Filter experience by category">
+          <button type="button" class="filter-btn active" data-exp-filter="all" aria-pressed="true">All roles (6)</button>
+          <button type="button" class="filter-btn" data-exp-filter="engineering" aria-pressed="false">Engineering</button>
+          <button type="button" class="filter-btn" data-exp-filter="research" aria-pressed="false">Research</button>
+          <button type="button" class="filter-btn" data-exp-filter="teaching" aria-pressed="false">Teaching</button>
+        </div>
+
+        <div class="timeline" id="experience-list" aria-live="polite"></div>
+
+        <div class="cta-band reveal" style="margin-top:44px;">
+          <div>
+            <h3>Want to see the flagship project in detail?</h3>
+            <p style="margin-top:6px;">Read the &ldquo;Why I built it&rdquo; story, pipeline overview, and roadmap for SignBridge.</p>
+          </div>
+          <a class="btn btn-primary" href="projects.html">Explore projects</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="data/site-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

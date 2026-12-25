@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — Rishikesh Battarusetty</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('rb-portfolio-theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-host"></div>
+
+  <main id="main-content" class="section" style="display:flex;align-items:center;">
+    <div class="container container-narrow" style="text-align:center;">
+      <span class="eyebrow" style="justify-content:center;">404</span>
+      <h1 style="margin:12px 0 14px;">Page not found</h1>
+      <p class="lead" style="margin:0 auto 28px;">
+        That page doesn&rsquo;t exist or may have moved. Head back to the home page to explore SignBridge, experience, and projects.
+      </p>
+      <div class="btn-group" style="justify-content:center;">
+        <a class="btn btn-primary" href="index.html">Back to Home</a>
+        <a class="btn btn-secondary" href="projects.html">View Projects</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="data/site-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

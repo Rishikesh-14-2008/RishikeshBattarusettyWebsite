@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certifications &amp; Honors — Rishikesh Battarusetty</title>
+  <meta name="description" content="Certifications, summer school participation, hackathons, and awards for Rishikesh Battarusetty.">
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('rb-portfolio-theme');
+        if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-page="certifications">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="site-header-host"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Certifications &amp; Learning</span>
+        <h1>Continuous learning &amp; recognition</h1>
+        <p class="lead">
+          Certifications across cloud generative AI, cybersecurity, AI fluency, and Python &mdash; alongside summer schools, hackathons, and research awards.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="certs-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Credentials</span>
+          <h2 id="certs-heading">Certifications</h2>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter certifications by topic">
+          <button type="button" class="filter-btn active" data-cert-filter="all" aria-pressed="true">All (5)</button>
+          <button type="button" class="filter-btn" data-cert-filter="ai-cloud" aria-pressed="false">AI &amp; Cloud</button>
+          <button type="button" class="filter-btn" data-cert-filter="security" aria-pressed="false">Security</button>
+          <button type="button" class="filter-btn" data-cert-filter="programming" aria-pressed="false">Programming</button>
+        </div>
+
+        <div class="grid grid-3" id="certs-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section-border" aria-labelledby="honors-heading">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <span class="eyebrow">Beyond the classroom</span>
+          <h2 id="honors-heading">Learning, hackathons &amp; honors</h2>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:14px;" id="honors-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-host"></div>
+  <script src="data/site-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
